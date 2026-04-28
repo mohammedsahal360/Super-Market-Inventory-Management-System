@@ -1,0 +1,277 @@
+:root{
+  --background: #e3d9ca;
+  --sidebarback: #fff;
+  --sidebarbuttons: #fff;
+  --sidebarselected: #DC143C;
+  --sidebtnhover: #F75270;
+  --buttons: #DC143C;
+  --buttonshover: #F75270;
+  --dark: #DC143C;
+  --light: #F75270;
+  /* Enthayii?? */
+  /*just setting some variable to change colors fast 
+  light pink akee hover in dashboard
+  ok njan just variable set cheyunullu colors finalised alla
+  ah ok*/
+}
+
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* button{
+  background-color: var(--buttons);
+  color: #dedede;
+  padding: 5px;
+  border-radius: 20px;
+  height: 30px;
+  width: 120px;
+  margin-bottom: 4px;
+  margin-top: 4px;
+}
+
+* button:hover{
+  margin-bottom: 6px;
+  margin-top: 2px;
+  transition: all 0.3s ease;
+  background-color: var(--buttonshover);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.App {
+  font-family: Arial, sans-serif;
+  background: var(--background);
+  min-height: 100vh;
+}
+
+table, td{
+  border: 0.1px solid;
+}
+
+th, td{
+  margin: 5px;
+}
+
+table{
+  border-radius:20px ;
+  padding: 10px;
+  width: 100%;
+}
+
+.box{
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.dashboardcomponent{
+  display: grid;
+  gap: 12px;
+  margin: auto;
+}
+
+.sidebar {
+  width: 220px;
+  color: white;
+  background-color: var(--sidebarback);
+  min-height: 100vh;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar button{
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  line-height: 1;
+  gap: 10px;
+  background-color: var(--sidebarbuttons);
+  color: var(--sidebarselected);
+  font-size: 14pt;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  height: 4vh;
+  width: auto;
+  justify-content: left;
+  text-align: left;
+  padding-left: 30px;
+}
+
+.sidebar button.active{
+  background-color: var(--sidebarselected);
+  color: #fff;
+}
+
+.sidebar-logo {
+  display: flex;
+  justify-content: center;
+}
+
+.logo-img {
+  width: 200px;        /* adjust size */
+  height: auto;
+  object-fit: contain;
+}
+
+
+.sidebar button:hover{
+  color: #fff;
+  background-color: var(--sidebtnhover);
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  margin: 8px 0;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background: white;
+  min-height: 100vh;
+}
+
+.dashboard-home h2 {
+  margin-bottom: 20px;
+}
+
+.inven{
+  display: flex;
+  flex-direction: column;
+  gap: 1vh;
+}
+
+.hide{
+  display: none;
+}
+
+.show{
+  display: grid;
+}
+
+button{
+  cursor: pointer;
+}
+
+.interfacebutton{
+  margin-left: auto;
+}
+
+.newitemform{
+  justify-content: center;
+  display: grid;
+  margin-right: auto;
+  gap: 1vh;
+}
+
+.formitem{
+  text-align: justify;
+}
+
+.gosling{
+  margin-right: auto;
+}
+
+.actiontd{
+
+}
+
+.actiontd button{
+
+}
+
+.interface h2{
+  justify-content: left;
+  text-align: left;
+  font-size: 20pt;
+}
+
+.nav-icon {
+  width: 20px;
+  height: 20px;
+  color: inherit;        /* 👈 inherit same color as text */
+}
+
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #34495e;
+  color: #f5f5f5;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  z-index: 9999;
+}
+
+.notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.welcomebox{
+  margin-bottom: 10px;
+  padding-left: 30px;
+}
+
+.bottomside{
+  margin-top: auto;
+  margin-bottom: 4vh;
+}
+
+.email{
+  color: #34495e;
+}
+
+.welcomebox{
+  display: flex;
+  justify-content: space-between;
+  width: 97%;
+}
+
+.welcomebox img{
+  height: 70px;
+  border-radius: 100px;
+}
+
+.bottomside button{
+  background-color: #DC143C;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px;
+}
+
+.newitemform input, .newitemform textarea{
+  margin-left: 20px;
+}
